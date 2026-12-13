@@ -1,64 +1,96 @@
-💫 Hi, I'm Zargham Hassan 👋
+🍥 ZARGHAM HASSAN | SHINOBI DEVELOPER
 
-🎓 Computer Science Undergraduate | 💻 Software Developer | 🤖 AI Enthusiast
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=FF8C00&center=true&vCenter=true&width=650&lines=Welcome+to+my+Shinobi+World!;Full+Stack+Developer;AI+%26+Automation+Enthusiast;Believe+It!+Dattebayo!" />
+</p><p align="center">
+  <img src="https://media.tenor.com/fCNJ5gEgwEYAAAAd/naruto-anime.gif" width="400" alt="Naruto Animation"/>
+</p><p align="center">
+  <img src="https://img.shields.io/badge/SHINOBI-Developer-orange?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/VILLAGE-Leaf-green?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LEVEL-Developer-black?style=for-the-badge"/>
+</p>---
 
-Passionate about building modern web applications, desktop software, and AI-powered automation systems.
+🥷 About Me
 
-🚀 What I Do
+Hi, I'm Zargham Hassan 👋
+
+Computer Science undergraduate and software developer passionate about building modern applications, intelligent AI agents, and automation systems.
+
+My Ninja Way: Learn • Build • Innovate • Never Give Up!
+
+⚔️ Shinobi Skills
 
 - 💻 Full-Stack Web Development
 - 🤖 Agentic AI & Desktop Assistants
 - 🖥️ Python & C# Desktop Applications
 - ⚙️ Backend Development & Database Architecture
 
-🛠️ Tech Stack
+🌀 Jutsu Arsenal | Tech Stack
 
-Languages:
+Languages
+
 "TypeScript" "JavaScript" "Python" "C++" "C#" "PHP" "Java" "SQL"
 
-Frontend & Backend:
+Frontend & Backend
+
 "React" "Next.js" "Node.js" "Express" "HTML5" "CSS3"
 
-AI & Automation:
+AI & Automation
+
 "OpenCV" "Agentic AI" "LLM Integrations"
 
-Databases:
+Databases
+
 "MySQL" "PostgreSQL" "Supabase" "SQLite"
 
-Tools & Platforms:
-"Git" "GitHub" "VS Code" "Visual Studio" "Linux" "Vercel" "Netlify"
+Tools
 
-📌 Current Focus
-
-- 🔭 Building full-stack applications and AI-powered assistants.
-- 🌱 Learning AI agents, system architecture, and distributed systems.
-- 🤝 Open to open-source contributions and collaborations.
-
-🌐 Connect With Me
-
-- LinkedIn: "Zargham Hassan" (https://www.linkedin.com/in/zargham-hassan-a6b7953a7/)
-- GitHub: "Zargham-007" (https://github.com/Zargham-007)
-- Instagram: "@zagiii007" (https://instagram.com/zagiii007)
-- Facebook: "Facebook Profile" (https://facebook.com/Zargham%20Hassan%20Zargham)
-- TikTok: "@zarghamlabs" (https://tiktok.com/@zarghamlabs)
-- YouTube: "ZeroGravityTV" (https://youtube.com/@ZeroGravityTV-c5z)
-- Email: zarghamyou608@gmail.com
-- Portfolio: "Visit Website" (https://my-protfolio-001.netlify.app)
+"Git" "GitHub" "VS Code" "Visual Studio" "Linux"
 
 ---
 
-📊 GitHub Stats
+🔥 Naruto's Ninja Motivation
 
-https://github-readme-stats.shion.dev/api?username=Zargham-007&theme=dark&hide_border=false
+<p align="center">
+  <img src="https://media.tenor.com/7p0g0GZ5qJAAAAAC/naruto-running.gif" width="300" alt="Naruto Running"/>
+</p>"A shinobi never gives up!"
 
-https://streak-stats.demolab.com/?user=Zargham-007&theme=dark&hide_border=false
+🎯 Current Ninja Missions
 
-https://github-readme-stats.shion.dev/api/top-langs/?username=Zargham-007&theme=dark&hide_border=false&layout=compact
+- 🔭 Building AI-powered applications and automation platforms.
+- 🌱 Learning AI Agents, Distributed Systems & Software Architecture.
+- 🤝 Open to open-source collaborations.
 
-🔝 Top Contributed Repo
+🏯 Shinobi Connections
 
-https://github-contributor-stats.vercel.app/api?username=Zargham-007&limit=5&theme=dark&combine_all_yearly_contributions=true
+<p align="center">
+  <a href="https://github.com/Zargham-007"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/zargham-hassan-a6b7953a7/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://instagram.com/zagiii007"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://tiktok.com/@zarghamlabs"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"/></a>
+  <a href="https://youtube.com/@ZeroGravityTV-c5z"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+</p><p align="center">
+  📧 **Email:** zarghamyou608@gmail.com
+  <br/>
+  🌐 **Portfolio:** https://my-protfolio-001.netlify.app
+</p>---
 
----
+📊 Shinobi Performance | GitHub Stats
 
-https://komarev.com/ghpvc/?username=Zargham-007&color=blue
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Zargham-007&theme=dark&hide_border=true"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=Zargham-007&theme=dark&hide_border=true"/>
+  <br/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zargham-007&theme=dark&hide_border=true&layout=compact"/>
+</p>🏆 Top Contributed Missions
+
+<p align="center">
+  <img src="https://github-contributor-stats.vercel.app/api?username=Zargham-007&limit=5&theme=dark&combine_all_yearly_contributions=true"/>
+</p>---
+
+<p align="center">
+  <img src="https://media.tenor.com/0y6J7j0AAAAAAAAC/naruto-uzumaki.gif" width="300" alt="Naruto Uzumaki"/>
+</p><h2 align="center">🍥 BELIEVE IT! DATTEBAYO! 🔥</h2><p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Zargham-007&color=orange&style=for-the-badge&label=SHINOBI+VISITORS"/>
+</p>
