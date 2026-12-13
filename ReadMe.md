@@ -45,17 +45,27 @@ Languages
 
 🌐 Connect With Me
 
-<div align="center">""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)" (https://github.com/Zargham-007)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/zargham-hassan-a6b7953a7/)
-""Instagram" (https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram)" (https://instagram.com/zagiii007)
-""TikTok" (https://img.shields.io/badge/TikTok-black?style=for-the-badge&logo=tiktok)" (https://tiktok.com/@zarghamlabs)
-""YouTube" (https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube)" (https://youtube.com/@ZeroGravityTV-c5z)
+<div align="center"><a href="https://github.com/Zargham-007">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a><a href="https://www.linkedin.com/in/zargham-hassan-a6b7953a7/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a><a href="https://instagram.com/zagiii007">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a><a href="https://tiktok.com/@zarghamlabs">
+<img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+</a><a href="https://youtube.com/@ZeroGravityTV-c5z">
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+</a><br/><br/>
 
-📧 Email: zarghamyou608@gmail.com
+<a href="mailto:zarghamyou608@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a><br/><br/>
 
-🌍 Portfolio: "Visit My Website" (https://my-protfolio-001.netlify.app)
-
-</div>---
+<a href="https://my-protfolio-001.netlify.app">
+<img src="https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a></div><br/><div align="center">
+  💬 Open to collaborations, innovative projects and new opportunities!
+</div>
 
 📊 GitHub Analytics
 
