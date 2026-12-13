@@ -1,3 +1,13 @@
+Zargham-007/
+│
+├── README.md
+│
+└── assets/
+    ├── naruto-banner.gif
+    ├── naruto-running.gif
+    ├── sasuke.gif
+    ├── kakashi.gif
+    └── naruto-profile.png
 🍥 ZARGHAM HASSAN | SHINOBI DEVELOPER
 
 <div align="center"><img src="assets/naruto-banner.gif" width="100%" alt="Naruto Animated Banner"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FF8C00&center=true&vCenter=true&width=650&lines=Welcome+to+my+Shinobi+World!;Full+Stack+Developer;AI+%26+Automation+Enthusiast;Never+Give+Up+%7C+Dattebayo!" alt="Typing SVG"/>🥷 Computer Science Student | Software Developer | AI Enthusiast
