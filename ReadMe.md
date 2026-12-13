@@ -21,17 +21,19 @@ I enjoy exploring new technologies, solving problems, and turning ideas into pra
 
 Languages
 
-"Languages" (https://skillicons.dev/icons?i=ts,js,python,cpp,cs,php,java)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=ts,js,python,cpp,cs,php,java" />
+</p>Frontend & Backend
 
-Frontend & Backend
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,vite" />
+</p>Databases & Tools
 
-"Development" (https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,sqlite,git,github,vscode,visualstudio,linux" />
+</p>AI & Automation
 
-Databases & Tools
-
-"Tools" (https://skillicons.dev/icons?i=mysql,postgres,supabase,sqlite,git,github,vscode,visualstudio,linux)
-
-AI & Automation: "OpenCV" "Agentic AI" "LLM Integrations"
+"OpenCV" "Agentic AI" "LLM Integrations" "Gemini API"
 
 🎯 Current Focus
 
